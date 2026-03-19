@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+</head>
+<body>
+
+    <h2>My Login Form</h2>
+    <p >welcome please log in </p>
+
+
+    <form>
+        <label for="usernameInput">username:</label>
+            <input type="text" id="usernameInput"/><br/>
+        <label for="passwordInput">password:</label>
+            <input  type="password" id="passwordInput"/>
+
+        <p id="message"></p>
+        <br/><br/>
+
+        <button class="btn" type="submit" onclick="verifyuser()">log in</button>
+        
+    </form>
+
+    <script>
+        function verifyuser(){
+            var username=document.getElementById("usernameInput").value;
+            var password=document.getElementById("passwordInput").value;
+
+            checkUserCreds(username,password);
+        }
+
+        function checkUserCreds(username,password) {
+            var systemUsername="Bond";
+            var systemPassword="007";
+
+            if(username == systemUsername && password == systemPassword){
+                document.getElementById("message").innerHTML ="Correct credentials, logging you in...";
+            } else {
+            document.getElementById("message").innerHTML ="Username or Password are incorrent TRY AGAIN";
+            }
+
+        }
+
+
+           
+
+    </script>
+    
+</body>
+</html>

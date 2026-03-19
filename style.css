@@ -1,0 +1,16 @@
+h2{
+    color: rgb(29, 132, 136);
+}
+
+input{
+    border: 2px solid rgb(255, 0, 221);
+    border-radius: 8px;
+    margin-bottom: 13px;
+}
+
+.btn{
+    background-color: rgb(51, 12, 54);
+    color: white;
+    padding: 11px 26px;
+    border-radius: 13px;
+}
